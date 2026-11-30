@@ -1,6 +1,6 @@
 ---
 date: 2026-11-17
-title: Wrap up of the 2026 Jülich Research Data Management Challenge
+title: IBG-TransFAIR: Bringing DataPLANT ARCs into the Spotlight at the 2026 Jülich RDM Challenge
 description: The final presentations for the 2026 RDM Challenge at Forschungszentrum Jülich.
 ---
 
@@ -14,10 +14,9 @@ Six interdisciplinary teams presented their results at the 2026 Research Data Ma
 <img src="../../assets/images/news/20261117_FZJRDMChallenge.jpeg" width="700"/>
 <figcaption style="text-align: center; font-size: 0.9em">
 Participants of the 2026 Jülich Research Data Management Challenge
-</figcaption>
+</figcaption> \
 
-
-#Bringing ARCs into agrosphere research
+# Bringing ARCs into agrosphere research
 
 The Institute of Bio- and Geosciences – Agrosphere (IBG-3) investigates complex processes in terrestrial systems, focusing on the interactions between soil, water, plants and the atmosphere. Its research combines experimental observations, laboratory measurements and computational modelling to better understand how ecosystems respond to climate and land-use change.
 
@@ -25,7 +24,7 @@ These interdisciplinary workflows generate diverse datasets that need to be docu
 
 IBG-TransFAIR provides a framework for exploring this transfer. By bringing the ARC approach into a new research domain, the project creates an opportunity to investigate how existing DataPLANT concepts and tools can be applied to different types of research data and workflows.
 
-#Expanding the ARC ecosystem
+# Expanding the ARC ecosystem
 
 For DataPLANT, this collaboration is particularly valuable. It demonstrates that ARCs have potential beyond their original application in plant science and can provide a foundation for FAIR data management in other environmental and interdisciplinary research fields.
 
