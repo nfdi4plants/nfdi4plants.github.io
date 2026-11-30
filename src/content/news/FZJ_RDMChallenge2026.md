@@ -1,6 +1,6 @@
 ---
 date: 2026-11-17
-title: IBG-TransFAIR: Bringing DataPLANT ARCs into the Spotlight at the 2026 Jülich RDM Challenge
+title: Bringing DataPLANT ARCs into the Spotlight at the 2026 Jülich RDM Challenge
 description: The final presentations for the 2026 RDM Challenge at Forschungszentrum Jülich.
 ---
 
