@@ -5,42 +5,52 @@ category: Webinar
 audience: [Users]
 description: 'In this weekly meeting Data Stewards answer questions, demonstrate tools and services or discuss data management issues.'
 when:
-  - 
+  -
     start: 2026-09-11T13:00:00
     end: 2026-09-11T14:00:00
-  - 
+  -
     start: 2026-09-18T13:00:00
     end: 2026-09-18T14:00:00
-  - 
+  -
     start: 2026-09-25T13:00:00
     end: 2026-09-25T14:00:00
-  - 
+  -
     start: 2026-10-02T13:00:00
     end: 2026-10-02T14:00:00
-  - 
+  -
     start: 2026-10-09T13:00:00
     end: 2026-10-09T14:00:00
-  - 
+  -
     start: 2026-10-16T13:00:00
     end: 2026-10-16T14:00:00
-  - 
+  -
     start: 2026-10-23T13:00:00
     end: 2026-10-23T14:00:00
-  - 
+  -
     start: 2026-10-30T13:00:00
     end: 2026-10-30T14:00:00
-  - 
+  -
     start: 2026-11-06T13:00:00
     end: 2026-11-06T14:00:00
-  - 
+  -
     start: 2026-11-13T13:00:00
     end: 2026-11-13T14:00:00
-  - 
+  -
     start: 2026-11-20T13:00:00
     end: 2026-11-20T14:00:00
-  - 
+  -
     start: 2026-11-27T13:00:00
     end: 2026-11-27T14:00:00
+  -
+    start: 2026-12-04T13:00:00
+    end: 2026-12-04T14:00:00
+  -
+    start: 2026-12-11T13:00:00
+    end: 2026-12-11T14:00:00
+  -
+    start: 2026-12-18T13:00:00
+    end: 2026-12-18T14:00:00
+
 mode: OnlineEventAttendanceMode
 tutors:
  - Data Stewards
