@@ -10,11 +10,9 @@ How can the DataPLANT ARC concept support research beyond plant science? The IBG
 
 Six interdisciplinary teams presented their results at the 2026 Research Data Management (RDM) Challenge Final Workshop at Forschungszentrum Jülich on 17 November 2026. Among them was IBG-TransFAIR, represented by Ulrich Loup (IBG-3), Angela Kranz (IBG-4), Volker Hofmann (HMC) and colleagues.
 
-
-<img src="../../assets/images/news/20261117_FZJRDMChallenge.jpeg" width="700" style="display: block; margin-bottom: 0;"/>
-
-<figcaption style="text-align: center; font-size: 0.7em; margin-top: -8px;">
-<strong>Participants of the 2026 Jülich Research Data Management Challenge</strong>
+![Participants of the 2026 Jülich Research Data Management Challenge](../../assets/images/news/20261117_FZJRDMChallenge.jpeg)
+<figcaption style="text-align: center; font-size: 0.9em">
+Participants of the 2026 Jülich Research Data Management Challenge.
 </figcaption>
 
 # Bringing ARCs into agrosphere research
