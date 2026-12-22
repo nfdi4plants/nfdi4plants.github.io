@@ -26,6 +26,24 @@ when:
   - 
     start: 2027-01-26T09:30:00
     end: 2027-01-26T12:00:00
+  -
+    start: 2027-02-02T09:30:00
+    end: 2027-02-02T12:00:00
+  -
+    start: 2027-02-09T09:30:00
+    end: 2027-02-09T12:00:00
+  -
+    start: 2027-02-16T09:30:00
+    end: 2027-02-16T12:00:00
+  -
+    start: 2027-02-23T09:30:00
+    end: 2027-02-23T12:00:00
+  -
+    start: 2027-03-02T09:30:00
+    end: 2027-03-02T12:00:00
+  -
+    start: 2027-03-09T09:30:00
+    end: 2027-03-09T12:00:00
 mode: OfflineEventAttendanceMode
 tutors:
   - HHU Data Stewards of CEPLAS & MibiNet
