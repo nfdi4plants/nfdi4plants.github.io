@@ -149,9 +149,21 @@ when:
   -
     start: 2026-12-09T09:00:00
     end: 2026-12-09T10:00:00
-
-
-
+  -
+    start: 2027-01-20T09:00:00
+    end: 2027-01-20T10:00:00
+  -
+    start: 2027-02-03T09:00:00
+    end: 2027-02-03T10:00:00
+  -
+    start: 2027-02-17T09:00:00
+    end: 2027-02-17T10:00:00
+  -
+    start: 2027-03-03T09:00:00
+    end: 2027-03-03T10:00:00
+  -
+    start: 2027-03-17T09:00:00
+    end: 2027-03-17T10:00:00
 mode: OnlineEventAttendanceMode
 image: ~/assets/images/events/datastewardcircle.png
 location:
