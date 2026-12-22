@@ -10,4 +10,4 @@
 
 ---
 
-Tagging reviewers @Freymaurer @Brilator
+Tagging reviewers @Freymaurer
